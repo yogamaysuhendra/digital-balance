@@ -1,0 +1,26 @@
+PANDUAN LOGIN DIGITAL BALANCE (MODE DEMO LOKAL)
+
+1. LOGIN ADMIN
+   Pilih tab Admin pada halaman login.
+   Email    : admin@digitalbalance.id
+   Password : Admin123!
+   Setelah berhasil, sistem membuka Dashboard Admin.
+
+2. LOGIN USER
+   Pilih Daftar sebagai User.
+   Isi nama, email, password minimal 8 karakter, dan konfirmasi password.
+   Setelah daftar, sistem otomatis masuk sebagai User dan membuka Pre-Test.
+   Pada login berikutnya, gunakan email dan password yang didaftarkan.
+
+3. CARA MENJALANKAN PROJECT
+   Ekstrak ZIP.
+   Buka terminal pada folder yang berisi package.json.
+   Jalankan: npm install
+   Setelah selesai: npm run dev
+
+CATATAN PENTING
+- Ini adalah autentikasi demo lokal untuk pengujian tampilan dan alur login.
+- Akun User disimpan pada localStorage browser/perangkat yang digunakan.
+- Akun dan data tidak tersinkron otomatis ke browser/perangkat lain.
+- Kredensial Admin demo berada di sisi aplikasi; jangan gunakan konfigurasi ini untuk website publik/produksi.
+- Untuk autentikasi aman dan sinkronisasi hasil Pre-Test/Post-Test antar perangkat, project harus dihubungkan ke backend seperti Supabase dan role Admin harus ditetapkan dari sisi server/database.
